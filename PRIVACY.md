@@ -2,7 +2,7 @@
 
 **🇲🇾 Bahasa Melayu** · [🇬🇧 English](#-english)
 
-*Kemas kini terakhir: 4 Disember 2026*
+*Kemas kini terakhir: 6 Disember 2026*
 
 JagaPMA (Jaga Phone Mak Ayah) ialah app yang memberi amaran tentang link scam, fail APK dan laman lucah. Polisi ini menerangkan data yang digunakan oleh app.
 
@@ -22,9 +22,9 @@ JagaPMA (Jaga Phone Mak Ayah) ialah app yang memberi amaran tentang link scam, f
 Bila anda tekan **"Hantar link ke anak"**, app membuka WhatsApp (atau SMS) dengan mesej yang mengandungi link tersebut. Mesej hanya dihantar jika **anda sendiri** tekan Hantar dalam WhatsApp/SMS, dan ia tertakluk kepada polisi privasi WhatsApp / pembekal SMS anda.
 
 ## Internet
-- **Versi Google Play:** tiada kebenaran internet langsung.
+- **Versi Google Play:** internet hanya digunakan untuk Google Safe Browsing (di bawah). Tiada kemas kini sendiri, tiada muat turun senarai scam, tiada semakan link pendek.
 - **Versi GitHub:** hanya menyemak versi baru dan memuat turun fail kemas kini dari GitHub (`api.github.com`, `github.com`). Tiada data peribadi dihantar.
-- **Versi GitHub — Google Safe Browsing (boleh dimatikan dalam Tetapan):** bila anda tekan link, app menghantar **4 bait pertama cap jari SHA-256 (hash)** link tersebut ke Google (`safebrowsing.googleapis.com`) untuk semak virus dan penipuan. Link penuh **tidak** dihantar dan Google tidak boleh tahu link sebenar daripada cap jari ini. Padanan dibuat dalam telefon. Tertakluk kepada [Polisi Privasi Google](https://policies.google.com/privacy).
+- **Kedua-dua versi — Google Safe Browsing (boleh dimatikan dalam Tetapan):** bila anda tekan link, app menghantar **4 bait pertama cap jari SHA-256 (hash)** link tersebut ke Google (`safebrowsing.googleapis.com`) untuk semak virus dan penipuan. Link penuh **tidak** dihantar dan Google tidak boleh tahu link sebenar daripada cap jari ini. Padanan dibuat dalam telefon. Tertakluk kepada [Polisi Privasi Google](https://policies.google.com/privacy).
 - **Versi GitHub — senarai scam:** sekali sehari app memuat turun senarai domain scam awam (`blocklist/domains.txt`) dari GitHub. Tiada data dihantar.
 - **Versi GitHub — link pendek (bit.ly, tinyurl…):** bila link pendek ditekan, app bertanya kepada servis link pendek tersebut ke mana link itu pergi (sama seperti membuka link). Laman destinasi tidak dihubungi.
 
@@ -44,7 +44,7 @@ Muzamil Mohd — buka isu di https://github.com/Muzamilmohd/jagapma-privacy/issu
 
 ## 🇬🇧 English
 
-*Last updated: 4 December 2026*
+*Last updated: 6 December 2026*
 
 JagaPMA (Jaga Phone Mak Ayah) is an app that warns about scam links, APK files and adult sites. This policy explains what data the app uses.
 
@@ -64,9 +64,9 @@ JagaPMA (Jaga Phone Mak Ayah) is an app that warns about scam links, APK files a
 When you tap **"Send link to my child"**, the app opens WhatsApp (or SMS) with a message containing that link. The message is only sent if **you** tap Send in WhatsApp/SMS, and it is subject to the privacy policy of WhatsApp / your SMS provider.
 
 ### Internet
-- **Google Play version:** no internet permission at all.
+- **Google Play version:** internet is used only for Google Safe Browsing (below). No self-update, no scam-list download, no short-link lookup.
 - **GitHub version:** only checks for new versions and downloads update files from GitHub (`api.github.com`, `github.com`). No personal data is sent.
-- **GitHub version — Google Safe Browsing (can be turned off in Settings):** when you tap a link, the app sends **the first 4 bytes of the link's SHA-256 fingerprint (hash)** to Google (`safebrowsing.googleapis.com`) to check for malware and scams. The full link is **never** sent, and Google cannot work out the real link from this fingerprint. Matching happens on the phone. Subject to [Google's Privacy Policy](https://policies.google.com/privacy).
+- **Both versions — Google Safe Browsing (can be turned off in Settings):** when you tap a link, the app sends **the first 4 bytes of the link's SHA-256 fingerprint (hash)** to Google (`safebrowsing.googleapis.com`) to check for malware and scams. The full link is **never** sent, and Google cannot work out the real link from this fingerprint. Matching happens on the phone. Subject to [Google's Privacy Policy](https://policies.google.com/privacy).
 - **GitHub version — scam list:** once a day the app downloads the public scam domain list (`blocklist/domains.txt`) from GitHub. No data is sent.
 - **GitHub version — short links (bit.ly, tinyurl…):** when a short link is tapped, the app asks that short-link service where it leads (just like opening it). The destination site is not contacted.
 
